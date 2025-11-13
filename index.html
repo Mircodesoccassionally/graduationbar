@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Degree Progress Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Degree Progress Tracker</h2>
+    <p>Live progress towards graduation. Default graduation date is <strong>Sep 1, 2029</strong>. Change dates below if needed.</p>
+
+    <div class="grid">
+      <label>
+        Program start
+        <input type="date" id="startDate" />
+      </label>
+      <label>
+        Graduation
+        <input type="date" id="gradDate" />
+      </label>
+    </div>
+
+    <div class="progress-container">
+      <div class="flex-between">
+        <div>Progress</div>
+        <div id="percentLabel">0%</div>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div><span>Elapsed</span><div id="daysElapsed">0d</div></div>
+      <div><span>Remaining</span><div id="daysLeft">0d</div></div>
+      <div><span>Total</span><div id="daysTotal">0d</div></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn-default" id="setDefault">Set to default (4y before Sep 2029)</button>
+      <button class="btn-copy" id="copyEmbed">Copy embed snippet</button>
+    </div>
+
+    <div class="timestamp">Current time: <span id="currentTime"></span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
